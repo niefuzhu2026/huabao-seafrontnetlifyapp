@@ -1,0 +1,9 @@
+space_no,floor,price,status
+P001,负一层,500000,available
+P002,负一层,500000,available
+P003,负一层,500000,reserved
+P004,负一层,550000,available
+P005,负一层,550000,sold
+P101,一层,450000,available
+P102,一层,450000,available
+P103,一层,500000,available
